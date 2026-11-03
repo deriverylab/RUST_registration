@@ -1,0 +1,22 @@
+
+# Local source snapshots: generated files, caches and local data
+target/
+build/
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+!.env.template
+id_rsa
+id_ed25519
+*.pfx
+*.p12

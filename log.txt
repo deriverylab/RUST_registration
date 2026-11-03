@@ -1,0 +1,11 @@
+./target/release/registration --dir ./input/ --iter 1 --channel 2 --outputdir ./output/ --threads 64
+./target/release/registration --dir ./input/ --iter 1 --channel 2 --outputdir ./output/ --subpixel dft --upsample 50 --threads 64
+
+
+ca ca bourre
+registration --dir ./stack2.tif --iter 1 --channel 1 --outputdir ./stack2_gpu_parab.tif --threads 64 --gpu
+registration --dir ./stack2.tif --iter 1 --channel 1 --outputdir ./stack2_cpu_parab.tif --threads 64 
+registration --dir ./stack2.tif --iter 1 --channel 1 --outputdir ./stack2_cpu_dft.tif --threads 64 --subpixel dft --upsample 50
+registration --dir ./stack2.tif --iter 1 --channel 1 --outputdir ./stack2_gpu_dft.tif --threads 64 --subpixel dft --upsample 50 --gpu
+
+
